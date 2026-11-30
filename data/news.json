@@ -1,20 +1,13 @@
 {
-  "lastUpdated": "2026-11-30T02:17:57.205471Z",
-  "count": 9,
+  "lastUpdated": "2026-11-30T12:34:52.485183Z",
+  "count": 7,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: Tehran says no progress in US talks; Yemen\u2019s Ras Isa hit",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
       "desc": "",
-      "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US",
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Sun, 29 Nov 2026 21:14:23 +0000"
+      "pubDate": "Mon, 30 Nov 2026 10:53:11 +0000"
     },
     {
       "source": "BBC",
@@ -29,13 +22,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Thu, 26 Nov 2026 06:01:58 GMT"
-    },
-    {
-      "source": "BBC",
-      "title": "<![CDATA[Iranian authorities flog singer who performed without hijab, lawyers say]]>",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss",
-      "desc": "",
-      "pubDate": "Mon, 23 Nov 2026 18:04:20 GMT"
     },
     {
       "source": "BBC",
@@ -60,10 +46,10 @@
     },
     {
       "source": "The Hill",
-      "title": "SpaceX labels report of Iran using Starlink to attack US 'patently false'",
-      "link": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+      "title": "Incoming Democratic veterans urge end to Iran war",
+      "link": "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/",
       "desc": "",
-      "pubDate": "Sun, 29 Nov 2026 20:28:46 +0000"
+      "pubDate": "Mon, 30 Nov 2026 02:29:20 +0000"
     }
   ]
 }
