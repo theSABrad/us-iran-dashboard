@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-01T05:16:57.974410Z",
-  "count": 6,
+  "lastUpdated": "2026-12-02T00:38:59.424721Z",
+  "count": 5,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: Iran vows new naval steps to counter US blockade \u2018soon\u2019",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
       "desc": "",
-      "pubDate": "Tue, 01 Dec 2026 00:00:00 +0000"
+      "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000"
     },
     {
       "source": "BBC",
@@ -36,13 +36,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cqg7xkv1rze1o?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Wed, 04 Nov 2026 22:14:41 GMT"
-    },
-    {
-      "source": "The Hill",
-      "title": "Iran seeks to break US blockade",
-      "link": "https://thehill.com/newsletters/defense-national-security/6249957-iran-seeks-to-break-us-blockade/",
-      "desc": "",
-      "pubDate": "Mon, 30 Nov 2026 23:32:32 +0000"
     }
   ]
 }
