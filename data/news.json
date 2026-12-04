@@ -1,14 +1,7 @@
 {
-  "lastUpdated": "2026-12-04T03:41:36.701524Z",
+  "lastUpdated": "2026-12-04T14:07:25.531605Z",
   "count": 5,
   "articles": [
-    {
-      "source": "Al Jazeera",
-      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Fri, 04 Dec 2026 00:00:00 +0000"
-    },
     {
       "source": "BBC",
       "title": "<![CDATA[Two Italians killed in strike in Kuwait, as Iran denies responsibility]]>",
@@ -36,6 +29,13 @@
       "link": "https://www.bbc.co.uk/news/videos/cqg7xkv1rze1o?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Wed, 04 Nov 2026 22:14:41 GMT"
+    },
+    {
+      "source": "NPR",
+      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "desc": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500"
     }
   ]
 }
