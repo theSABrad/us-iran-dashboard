@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-04T22:13:58.829820Z",
-  "count": 6,
+  "lastUpdated": "2026-12-05T05:02:59.462632Z",
+  "count": 8,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
       "desc": "",
-      "pubDate": "Fri, 04 Dec 2026 20:05:19 +0000"
+      "pubDate": "Sat, 05 Dec 2026 00:00:00 +0000"
     },
     {
       "source": "BBC",
@@ -43,6 +43,20 @@
       "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
       "desc": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
       "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500"
+    },
+    {
+      "source": "The Hill",
+      "title": "US destroys another Iranian sea drone attempting to lay mines",
+      "link": "https://thehill.com/newsletters/defense-national-security/6260856-us-destroys-another-iranian-sea-drone-attempting-to-lay-mines/",
+      "desc": "",
+      "pubDate": "Sat, 05 Dec 2026 00:53:32 +0000"
+    },
+    {
+      "source": "The Hill",
+      "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
+      "link": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+      "desc": "",
+      "pubDate": "Fri, 04 Dec 2026 23:59:20 +0000"
     }
   ]
 }
