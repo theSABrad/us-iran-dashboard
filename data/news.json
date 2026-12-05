@@ -1,13 +1,34 @@
 {
-  "lastUpdated": "2026-12-05T14:51:21.023849Z",
-  "count": 6,
+  "lastUpdated": "2026-12-05T22:03:59.686878Z",
+  "count": 10,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iran\u2019s influenza outbreak could be deadlier this winter as US siege bites",
-      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "title": "Iran\u2019s national identity in the face of the US-Israeli War",
+      "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
       "desc": "",
-      "pubDate": "Sat, 05 Dec 2026 12:50:14 +0000"
+      "pubDate": "Sat, 05 Dec 2026 21:11:39 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Is Iran\u2019s influence weakening in Iraq?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sat, 05 Dec 2026 20:06:41 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sat, 05 Dec 2026 15:33:49 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution",
+      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sat, 05 Dec 2026 15:20:01 +0000"
     },
     {
       "source": "BBC",
@@ -43,6 +64,13 @@
       "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
       "desc": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
       "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500"
+    },
+    {
+      "source": "The Hill",
+      "title": "All sides of the Iran War are finding incentives to escalate",
+      "link": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
+      "desc": "",
+      "pubDate": "Sat, 05 Dec 2026 18:00:00 +0000"
     }
   ]
 }
