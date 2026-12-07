@@ -1,20 +1,34 @@
 {
-  "lastUpdated": "2026-12-07T05:01:06.947969Z",
-  "count": 6,
+  "lastUpdated": "2026-12-07T17:48:04.668449Z",
+  "count": 7,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "title": "Iranians fear renewed attacks despite Israel\u2019s leadership change",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
       "desc": "",
-      "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000"
+      "pubDate": "Mon, 07 Dec 2026 14:24:12 +0000"
     },
     {
       "source": "Al Jazeera",
-      "title": "US says F-16 likely downed by \u2018incorrect targeting\u2019 near Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "title": "Iran refutes UN chief\u2019s claim that NPT caps enrichment: Who\u2019s right?",
+      "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
       "desc": "",
-      "pubDate": "Sun, 06 Dec 2026 23:36:49 +0000"
+      "pubDate": "Mon, 07 Dec 2026 14:13:15 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Students\u2019 Day reminds Iranians of the cost of US sanctions on education",
+      "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Mon, 07 Dec 2026 13:29:16 +0000"
+    },
+    {
+      "source": "BBC",
+      "title": "<![CDATA[Iran says women can ride motorcycles - but only if they wear a hijab]]>",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "desc": "",
+      "pubDate": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
       "source": "BBC",
@@ -36,13 +50,6 @@
       "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
       "desc": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
       "pubDate": "Sun, 06 Dec 2026 12:13:38 -0500"
-    },
-    {
-      "source": "The Hill",
-      "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
-      "link": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
-      "desc": "",
-      "pubDate": "Sun, 06 Dec 2026 23:22:19 +0000"
     }
   ]
 }
