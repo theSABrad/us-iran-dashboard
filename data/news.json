@@ -1,34 +1,41 @@
 {
-  "lastUpdated": "2026-12-09T02:59:33.627440Z",
-  "count": 7,
+  "lastUpdated": "2026-12-09T16:00:23.854722Z",
+  "count": 9,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions",
-      "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "title": "Iran \u2018highly likely\u2019 behind cyberattack hitting industrial devices, UK says",
+      "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
       "desc": "",
-      "pubDate": "Wed, 09 Dec 2026 02:02:52 +0000"
+      "pubDate": "Wed, 09 Dec 2026 13:05:41 +0000"
     },
     {
       "source": "Al Jazeera",
-      "title": "US says Iran\u2019s economic collapse in \u2018acceleration phase\u2019",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "title": "Iran declares Strait of Hormuz will remain under its control \u2018forever\u2019",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
       "desc": "",
-      "pubDate": "Wed, 09 Dec 2026 01:54:20 +0000"
+      "pubDate": "Wed, 09 Dec 2026 13:05:31 +0000"
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
       "desc": "",
-      "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000"
+      "pubDate": "Wed, 09 Dec 2026 12:22:26 +0000"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Can Qatar still mediate after Iran\u2019s attack on its LNG carrier?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "source": "BBC",
+      "title": "<![CDATA[Iran in public shutdown over flu outbreak and gas shortages]]>",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "desc": "",
-      "pubDate": "Tue, 08 Dec 2026 20:32:03 +0000"
+      "pubDate": "Wed, 09 Dec 2026 12:49:43 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "<![CDATA[Iranian man denies spying on UK Foreign Office staff]]>",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+      "desc": "",
+      "pubDate": "Wed, 09 Dec 2026 13:50:03 GMT"
     },
     {
       "source": "BBC",
@@ -50,6 +57,13 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
+    },
+    {
+      "source": "NPR",
+      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+      "desc": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+      "pubDate": "Wed, 09 Dec 2026 03:40:12 -0500"
     }
   ]
 }
