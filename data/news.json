@@ -1,14 +1,7 @@
 {
-  "lastUpdated": "2026-12-11T02:08:17.221207Z",
-  "count": 8,
+  "lastUpdated": "2026-12-11T18:49:18.669060Z",
+  "count": 6,
   "articles": [
-    {
-      "source": "Al Jazeera",
-      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 +0000"
-    },
     {
       "source": "BBC",
       "title": "<![CDATA[Iran in public shutdown over flu outbreak and gas shortages]]>",
@@ -45,18 +38,11 @@
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
     },
     {
-      "source": "NPR",
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-      "desc": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-      "pubDate": "Wed, 09 Dec 2026 03:40:12 -0500"
-    },
-    {
       "source": "The Hill",
-      "title": "House passes Iran war powers resolution for fourth time",
-      "link": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+      "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+      "link": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
       "desc": "",
-      "pubDate": "Thu, 10 Dec 2026 23:20:38 +0000"
+      "pubDate": "Fri, 11 Dec 2026 17:49:32 +0000"
     }
   ]
 }
