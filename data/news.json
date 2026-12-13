@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-12T10:49:55.502864Z",
-  "count": 5,
+  "lastUpdated": "2026-12-13T03:27:56.120171Z",
+  "count": 6,
   "articles": [
+    {
+      "source": "Al Jazeera",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000"
+    },
     {
       "source": "BBC",
       "title": "<![CDATA[Iran in public shutdown over flu outbreak and gas shortages]]>",
