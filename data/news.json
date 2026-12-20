@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T02:43:36.626635Z",
-  "count": 6,
+  "lastUpdated": "2026-12-20T08:50:32.558215Z",
+  "count": 4,
   "articles": [
     {
       "source": "Al Jazeera",
@@ -11,17 +11,10 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: Tehran warns US of \u2018greater\u2019 risks if fighting resumes",
+      "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
       "desc": "",
       "pubDate": "Sun, 20 Dec 2026 00:00:26 +0000"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Iran claims the US is arming dissidents. Is it true?",
-      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Sat, 19 Dec 2026 23:44:32 +0000"
     },
     {
       "source": "BBC",
@@ -36,13 +29,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
-    },
-    {
-      "source": "The Hill",
-      "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as 'mistake'",
-      "link": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
-      "desc": "",
-      "pubDate": "Sat, 19 Dec 2026 20:37:33 +0000"
     }
   ]
 }
