@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-19T23:37:45.120396Z",
-  "count": 3,
+  "lastUpdated": "2026-12-20T02:43:36.626635Z",
+  "count": 6,
   "articles": [
+    {
+      "source": "Al Jazeera",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sun, 20 Dec 2026 01:41:09 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Iran war live: Tehran warns US of \u2018greater\u2019 risks if fighting resumes",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sun, 20 Dec 2026 00:00:26 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sat, 19 Dec 2026 23:44:32 +0000"
+    },
     {
       "source": "BBC",
       "title": "<![CDATA[Desperate appeals from women on death row in Iran after protests]]>",
