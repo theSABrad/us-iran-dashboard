@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "2026-12-23T09:19:40.643050Z",
-  "count": 11,
+  "lastUpdated": "2026-12-23T18:21:55.711123Z",
+  "count": 10,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "title": "Iran\u2019s strategy for a wider war and building economic resilience",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
       "desc": "",
-      "pubDate": "Wed, 23 Dec 2026 07:55:25 +0000"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Wed, 23 Dec 2026 01:49:45 +0000"
+      "pubDate": "Wed, 23 Dec 2026 15:43:05 +0000"
     },
     {
       "source": "BBC",
-      "title": "<![CDATA[New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda]]>",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "title": "<![CDATA[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting]]>",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "desc": "",
-      "pubDate": "Tue, 22 Dec 2026 22:17:03 GMT"
+      "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "<![CDATA[Iran's detention of British couple arbitrary, UK Foreign Office says]]>",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+      "desc": "",
+      "pubDate": "Wed, 23 Dec 2026 13:54:28 GMT"
     },
     {
       "source": "BBC",
@@ -60,24 +60,17 @@
     },
     {
       "source": "NPR",
+      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "desc": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+      "pubDate": "Wed, 23 Dec 2026 07:14:37 -0500"
+    },
+    {
+      "source": "NPR",
       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
       "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
       "desc": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
       "pubDate": "Wed, 23 Dec 2026 01:11:14 -0500"
-    },
-    {
-      "source": "The Hill",
-      "title": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
-      "link": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
-      "desc": "",
-      "pubDate": "Wed, 23 Dec 2026 01:22:47 +0000"
-    },
-    {
-      "source": "The Hill",
-      "title": "Senate to grill Hegseth over Iran war",
-      "link": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
-      "desc": "",
-      "pubDate": "Tue, 22 Dec 2026 23:26:12 +0000"
     }
   ]
 }
