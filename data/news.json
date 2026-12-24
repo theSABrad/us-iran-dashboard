@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T09:36:04.000784Z",
+  "lastUpdated": "2026-12-24T18:01:10.253938Z",
   "count": 8,
   "articles": [
+    {
+      "source": "Al Jazeera",
+      "title": "From \u2018shareholder\u2019 to mere neighbour? Why Iran is lashing out at Iraq",
+      "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Thu, 24 Dec 2026 13:54:46 +0000"
+    },
     {
       "source": "BBC",
       "title": "<![CDATA[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting]]>",
@@ -50,13 +57,6 @@
       "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
       "desc": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
       "pubDate": "Wed, 23 Dec 2026 07:14:37 -0500"
-    },
-    {
-      "source": "NPR",
-      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-      "desc": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-      "pubDate": "Wed, 23 Dec 2026 01:11:14 -0500"
     }
   ]
 }
