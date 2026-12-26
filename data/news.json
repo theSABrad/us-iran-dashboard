@@ -1,13 +1,20 @@
 {
-  "lastUpdated": "2026-12-26T09:12:45.694371Z",
-  "count": 7,
+  "lastUpdated": "2026-12-26T17:04:36.115856Z",
+  "count": 11,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
       "desc": "",
-      "pubDate": "Sat, 26 Dec 2026 06:26:45 +0000"
+      "pubDate": "Sat, 26 Dec 2026 16:55:29 +0000"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Sat, 26 Dec 2026 12:38:46 +0000"
     },
     {
       "source": "BBC",
@@ -50,6 +57,27 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
+    },
+    {
+      "source": "The Hill",
+      "title": "End the economic war on Iran too",
+      "link": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+      "desc": "",
+      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "The Hill",
+      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+      "link": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+      "desc": "",
+      "pubDate": "Sat, 26 Dec 2026 14:58:04 +0000"
+    },
+    {
+      "source": "The Hill",
+      "title": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+      "link": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+      "desc": "",
+      "pubDate": "Sat, 26 Dec 2026 14:24:21 +0000"
     }
   ]
 }
