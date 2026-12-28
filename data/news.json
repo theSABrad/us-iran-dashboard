@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-27T19:17:10.029382Z",
-  "count": 8,
+  "lastUpdated": "2026-12-28T00:23:40.155983Z",
+  "count": 9,
   "articles": [
+    {
+      "source": "Al Jazeera",
+      "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "desc": "",
+      "pubDate": "Mon, 28 Dec 2026 00:00:00 +0000"
+    },
     {
       "source": "Al Jazeera",
       "title": "Wartime budget leaves Iranian workers facing runaway inflation",
       "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
       "desc": "",
       "pubDate": "Sun, 27 Dec 2026 17:54:48 +0000"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Sun, 27 Dec 2026 15:06:02 +0000"
     },
     {
       "source": "BBC",
@@ -57,6 +57,13 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
+    },
+    {
+      "source": "The Hill",
+      "title": "Secret\u00a0Air Force study found\u00a0Iran war exposed US military vulnerabilities against China: Report",
+      "link": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+      "desc": "",
+      "pubDate": "Sun, 27 Dec 2026 20:04:57 +0000"
     }
   ]
 }
