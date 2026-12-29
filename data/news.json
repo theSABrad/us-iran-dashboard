@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-29T05:12:03.321047Z",
-  "count": 9,
+  "lastUpdated": "2026-12-29T14:09:51.985355Z",
+  "count": 7,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "British couple imprisoned in Iran plead for international help",
-      "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "title": "Iran officials denounce US attack on Cuba, warn of \u2018urgent threat\u2019 to peace",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
       "desc": "",
-      "pubDate": "Mon, 28 Dec 2026 23:34:13 +0000"
+      "pubDate": "Tue, 29 Dec 2026 09:43:25 +0000"
     },
     {
       "source": "BBC",
@@ -50,20 +50,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
-    },
-    {
-      "source": "The Hill",
-      "title": "US military strikes Iranian sea drone possibly trying 'to lay mines' in Strait of Hormuz",
-      "link": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
-      "desc": "",
-      "pubDate": "Tue, 29 Dec 2026 00:45:52 +0000"
-    },
-    {
-      "source": "The Hill",
-      "title": "McEntee: Cuba attack 'makes more sense than Iran'",
-      "link": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
-      "desc": "",
-      "pubDate": "Mon, 28 Dec 2026 21:23:17 +0000"
     }
   ]
 }
