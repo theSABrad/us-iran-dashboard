@@ -1,20 +1,13 @@
 {
-  "lastUpdated": "2027-01-01T01:43:53.029878Z",
+  "lastUpdated": "2027-01-01T10:26:56.522474Z",
   "count": 9,
   "articles": [
     {
       "source": "Al Jazeera",
-      "title": "Iranian foreign minister says Tehran \u2018ready for war\u2019 as US mulls next steps",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
       "desc": "",
-      "pubDate": "Fri, 01 Jan 2027 00:16:17 +0000"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Iran war live: Tehran warns of \u2018immediate\u2019 response as Trump mulls strikes",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "desc": "",
-      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0000"
+      "pubDate": "Fri, 01 Jan 2027 08:07:19 +0000"
     },
     {
       "source": "BBC",
@@ -64,6 +57,13 @@
       "link": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
       "desc": "",
       "pubDate": "Mon, 02 Nov 2026 06:00:54 GMT"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+      "link": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+      "desc": "",
+      "pubDate": "Fri, 01 Jan 2027 03:48:24 +0000"
     }
   ]
 }
